@@ -1,0 +1,33 @@
+{
+    "name": "Umbrae One",
+    "type": "BASE",
+    "symbol": "U1",
+    "decimals": 18,
+    "website": "https://www.umbrae.io/",
+    "description": "U1 is the native token of Ignis AI Labs, powering the Umbrae DLMM platform on Base. Lock U1 to earn 5% of all platform fees, plus trader-progression perks and premium-tier access across trading, missions, and leaderboards. 5M fixed supply.",
+    "explorer": "https://basescan.org/token/0x14a4e80d633aF55Ace1160c320f5a36D41CCEd3E",
+    "research": "",
+    "status": "active",
+    "id": "0x14a4e80d633aF55Ace1160c320f5a36D41CCEd3E",
+    "links": [
+        {
+            "name": "twitter",
+            "url": "https://x.com/Umbrae_Ignis"
+        },
+        {
+            "name": "discord",
+            "url": "https://discord.gg/ial"
+        },
+        {
+            "name": "github",
+            "url": "https://github.com/Ignis-AI-Labs"
+        },
+        {
+            "name": "whitepaper",
+            "url": "https://www.ignislabs.ai/assets/docs/umbrae-business-plan.pdf"
+        }
+    ],
+    "tags": [
+        "defi"
+    ]
+}
